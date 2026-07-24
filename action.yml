@@ -1,0 +1,10 @@
+name: "Joke Action"
+description: "A simple GitHub Action that tells a random joke."
+
+outputs:
+  joke:
+    description: "A random joke"
+
+runs:
+  using: node24
+  main: dist/index.js
